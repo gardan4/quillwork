@@ -11,7 +11,7 @@ repository = "https://github.com/gardan4/quillwork"
 homepage = "https://github.com/gardan4/quillwork"
 
 [workspace.dependencies]
-quick-xml = "0.42.0"
+quick-xml = "0.43.0"
 zip = { version = "9.1.2", default-features = false, features = ["deflate-flate2-zlib-rs"] }
 flate2 = { version = "1", default-features = false, features = ["zlib-rs"] }
 crc32fast = "1"
